@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 import type { FormEvent } from "react";
-import { ArrowRight, BadgeCheck, Camera, Check, ChevronRight, CircleUserRound, Compass, Crown, Eye, EyeOff, Heart, ImagePlus, LockKeyhole, LogOut, Mail, MessageCircle, ShieldCheck, Sparkles, UserRound, Users, X } from "lucide-react";
+import { ArrowRight, BadgeCheck, Check, ChevronRight, CircleUserRound, Compass, Eye, EyeOff, Heart, ImagePlus, LockKeyhole, LogOut, Mail, MessageCircle, ShieldCheck, Sparkles, UserRound, Users, X } from "lucide-react";
 import { configured, supabase } from "./lib/supabase";
 import type { Session } from "@supabase/supabase-js";
 
