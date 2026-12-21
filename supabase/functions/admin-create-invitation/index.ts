@@ -14,7 +14,7 @@ Deno.serve(async (req: Request) => {
   let body:{email?:string;account_type?:string;expires_in_days?:number};
   try{body=await req.json()}catch{return reply({error:"Invalid JSON body"},400)}
   const email=String(body.email||"").trim().toLowerCase(),type=body.account_type,days=Number(body.expires_in_days??7);
-  if(!/^[^\s@]+@[^\s@]+\\.[^\s@]+$/.test(email))return reply({error:"A valid email address is required"},400);
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email))return reply({error:"A valid email address is required"},400);
   if(type!=="client"&&type!=="professional")return reply({error:"Invalid account type"},400);
   if(![1,7,14,30].includes(days))return reply({error:"Invalid invitation duration"},400);
   const bytes=crypto.getRandomValues(new Uint8Array(24)),code=Array.from(bytes,b=>b.toString(16).padStart(2,"0")).join("");
