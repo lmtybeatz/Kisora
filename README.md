@@ -19,4 +19,4 @@ International invitation-only platform connecting clients and verified professio
 Never expose Supabase service-role credentials in browser code. All privileged operations must run server-side and enforce authorization.
 
 ## Status
-Repository initialized. Application implementation and deployment are pending.
+Core application scaffold implemented: invitation-based registration, adult eligibility checks, client/professional profiles, Supabase authentication, profile editing, and an admin invitation interface. Production deployment is managed by Cloudflare Pages from the `main` branch. External identity verification and payment-provider activation remain configuration steps.
